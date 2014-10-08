@@ -13,7 +13,7 @@ This tutorial has 3 sections:
 
     Provides the detailed description of the business functionality, the class diagram to show the relationship between the business objects.
 
-2. [Cristalied](Patient-Tracking-Cristalised)
+2. [Cristalised](Patient-Tracking-Cristalised)
 
     Provides detailed guidelines to map the business objects of the tutorial to the cristalise concepts and entities
 
