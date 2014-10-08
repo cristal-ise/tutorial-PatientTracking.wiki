@@ -10,6 +10,7 @@ This is an advanced tutorial for developers and architects. It is expected that 
 This advanced tutorial has 3 sections: 
 
 1. [Description](Patient-Tracking-Description)
+
     Provides the detailed description of the business functionality, provides the class diagram to analyse the relationship between the business entities.
 
 2. [Cristalied](Patient Tracking Cristalised)
