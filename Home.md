@@ -8,8 +8,7 @@ Purpose
 This is an advanced tutorial for developers and architects. It is expected that you are familiar with the concepts of 'Description-Driven Approach'. It is advisable to read the [Introduction](/cristal-ise/kernel/wiki/Introduction) and [Technical Introduction](/cristal-ise/kernel/wiki/Technical-Introduction) of cristalise-kernel. Additionally papers listed in [Further Reading section](/cristal-ise/kernel/wiki/Technical-Introduction#further-reading) could be read before attempting the tutorial. Prior knowledge of Java, XML and XSD is required.
 
 This tutorial has 3 sections: 
-=============================
-
+-----------------------------
 1. [Description](Patient-Tracking-Description)
 
     Provides the detailed description of the business functionality, the class diagram to show the relationship between the business objects.
