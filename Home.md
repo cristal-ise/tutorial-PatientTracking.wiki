@@ -11,9 +11,12 @@ This advanced tutorial has 3 sections:
 
 1. [Description](Patient-Tracking-Description)
 
-    Provides the detailed description of the business functionality, provides the class diagram to analyse the relationship between the business entities.
+    Provides the detailed description of the business functionality, the class diagram to show the relationship between the business objects.
 
-2. [Cristalied](Patient Tracking Cristalised)
-    Mapping to cristalise concepts
-   
-3. [Implementation](Patient Tracking Implementation)
+2. [Cristalied](Patient-Tracking-Cristalised)
+
+    Provides detailed guidelines to map the business objects of the tutorial to the cristalise concepts and entities
+
+3. [Implementation](Patient-Tracking-Implementation)
+
+   Provides the step-by-step guidelines to create the cristalise entities defined in previous section
