@@ -1,0 +1,23 @@
+Class Diagram
+-------------
+
+![Pateint Tracking Cristalised](https://api.genmymodel.com/projects/cf074a44-3210-4172-8955-94e567e19e43/diagrams/_Tz-t4i9QEeSxYsF3O4XI1g/svg)
+
+### Patient
+
+- MedicalHistory
+- CheckList
+- Checkup
+
+### Resource
+
+- Physician
+- Specialist
+- Equipment
+- Calendar
+- Appointment
+
+### Protocol
+
+- SpecialistType
+- EquipmentType
