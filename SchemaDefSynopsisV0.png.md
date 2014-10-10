@@ -1,1 +1,0 @@
-![SchemaDefSynopsisV0](SchemaDefSynopsisV0.png)
