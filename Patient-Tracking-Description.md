@@ -8,7 +8,7 @@ The functionalities of the system is described in the form of one long scenario.
 2. Jean the Physician examines Joe, checks his blood pressure and updates his medical records
 3. Jean prescribes the following medical check-ups and Specialist analysis:
    * ECG
-   * Blood Biochemical analysis
+   * Blood Biochemical Analysis
    * Urinalysis
    * Comprehensive eye examination
 4. Joe reserves an appointment with the different Specialists
