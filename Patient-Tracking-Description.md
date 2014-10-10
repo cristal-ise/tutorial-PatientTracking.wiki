@@ -28,20 +28,23 @@ The diagram below should be considered as an analysis diagram that could for the
 
 
 ### Patient
+Patient is the core element of the system. It has attributes like Name, NI Number, Sex, Weigth, but it is important to analisy which data can change.
 
-- MedicalHistory
-- CheckList
-- Checkup
+- *MedicalHistory* - Maintains the entire medical history of a person
+- *CheckList* - The current list of checkups prescbed by the Physician
+- *Checkup* - One examination done by a Specialist
 
 ### Resource
+Resource is a entity which time needs to be managed
 
-- Physician
-- Specialist
-- Equipment
-- Calendar
-- Appointment
+- *Physician* - Medical doctor who carries out basic checkups and can prescibe specific one done by a Specialist
+- *Specialist* - Mdical Doctor who carries out scpecial medical examinations, tests, analisys
+- *Equipment* - A piece of hardware/software used by a Specialist
+- *Calendar* - A pleace which holds the ordered list of Appointments for one Resource
+- *Appointment* - An agreed timeslot to carry out a Chekup for a Patient
 
 ### Protocol
+Protocol is full description of the collection of Checkups that the given organisation, e.g. hospital, is aligable to carry out. Such list can change, and it can include complex interdependent steps.
 
-- SpecialistType
-- EquipmentType
+- *SpecialistType* - A defintions to describe who can carry out a given step in the Protocol
+- *EquipmentType* - A defintions to describe the piece of hardware/software which is used during carry a step in the Protocol

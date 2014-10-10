@@ -1,7 +1,7 @@
 Welcome to the advanced Patient Tracking tutorial of cristal-ise!
 ----------------------------------------------------------------
 
-To get started first you need to [install](/cristal-ise/kernel/wiki/Getting-Started) 4 modules: kernel, ldap, xmldb and gui
+To get started first you need to [install](/cristal-ise/kernel/wiki/Getting-Started) 5 modules: kernel, ldap, xmldb, gui and dev
 
 Purpose
 -------
