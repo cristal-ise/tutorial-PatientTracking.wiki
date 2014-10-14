@@ -5,7 +5,7 @@ Sequence of actions using the Cristalise GUI
 
 ### Create Outcome Definition (Schema) with Elementary Activity
 
-For the sake of simplicity the same Schema is assigned to all Activities and all Activities will be executed manually by a User
+For the sake of simplicity the same Schema is assigned to all Activities and all Activities will be executed manually by a User.
 
 1. Open /dev/SchemaFactory Item
    1. `Excecute CreateNewSchema ObjectName:Synopsis SubFolder:tutorial`
@@ -21,17 +21,38 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
    - `Excecute CreateNewElementaryActivityDef ObjectName:'Comprehensive Eye Examination' SubFolder:tutorial`
    - Check that there are 4 Activity Decription Items created in /desc/ActivityDesc/tutorial
 
-1. Open all Elementary Activites in /desc/ActivityDesc/tutorial and perform these steps for each of them
-   1. Execute EditDefinition AgentRole:Hematologist SchemaType:Synopsis SchemaVersion:0
-   1. Execute AssignNewSchemaVersionFromLast
+1. Open Elementary Activites listed bellow in /desc/ActivityDesc/tutorial and perform these steps for each of them
+   - activity - role pairs 
+       - Blood Biochemical Analysis - Hematologist
+       - Urinalysis - Internist
+       - ECG - Cardiologist
+       - Comprehensive Eye Examination - Optometrist
+
+   1. `Execute EditDefinition AgentRole:ROLENAME SchemaType:Synopsis SchemaVersion:0`
+   1. `Execute AssignNewSchemaVersionFromLast`
+
 
 ### Create Compostie Activity
 
 1. Open /dev/CompositeActivityDefFactory Item
    - `Excecute CreateNewCompositeActivityDef ObjectName:Protocol SubFolder:tutorial`
-   - Check that there is a 5th Activity Decription Items created in /desc/ActivityDesc/tutorial
+   - Check that there is a 5th Activity Decription Items (type=Composite) created in /desc/ActivityDesc/tutorial
 
-1. Open /desc/ActivityDesc/tutorial/Protocol Item (which was just created before)
-   - `Start EditDefinition`
+1. Open /desc/ActivityDesc/tutorial/Protocol Item
+   1. `Start EditDefinition`
+   1. Edit the workflow schema shown bellow. This is not a trivial 
+   1. `Finish EditDefinition`
+   1. `Execute AssignNewSchemaVersionFromLast`
+
+![Cristalise GUI](ElementaryActivityDefFactory.png)
 
 
+### Create All Roles and Agents
+
+
+### Create Description Item called Patient
+
+
+### Create Patient Item called Joe
+
+### Instanciate Joe from Patient
