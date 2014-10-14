@@ -44,7 +44,7 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
    1. `Finish EditDefinition`
    1. `Execute AssignNewSchemaVersionFromLast`
 
-![Cristalise GUI](ElementaryActivityDefFactory.png)
+![Cristalise GUI](ProtocolCompActDef.png)
 
 
 ### Create All Roles and Agents
