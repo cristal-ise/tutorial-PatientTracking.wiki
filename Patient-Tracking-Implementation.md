@@ -3,7 +3,7 @@ Sequence of actions using the Cristalise GUI
 
 ![Cristalise GUI](ElementaryActivityDefFactory.png)
 
-### Create Outcome Definition (Schema) with Elementary Activity
+### Create Outcome Definition (Schema) and 4 Elementary Activities Definitions
 
 For the sake of simplicity the same Schema is assigned to all Activities and all Activities will be executed manually by a User.
 
@@ -12,7 +12,9 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
    1. Open /desc/OutcomeDesc/tutorial/Synopsis Item
        1. `Execute EditDefinition` and copy the content of Synopsis.xsd attached to the text
        1. `Execute AssignNewSchemaVersionFromLast` - this creates the version 0 of the Schema
-       1. Check (last, 0) properites of Event 1 for Outcome Type Schema in Data Viewer ([screenshot](SchemaDefSynopsisV0.png))
+       1. Check (last, 0) properites of Event 1 for Outcome Type Schema in Data Viewer
+
+![Cristalise GUI](SchemaDefSynopsisV0.png)
 
 1. Open /dev/ElementaryActivityDefFactory Item
    - `Excecute CreateNewElementaryActivityDef ObjectName:ECG SubFolder:tutorial`
@@ -40,7 +42,7 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
 
 1. Open /desc/ActivityDesc/tutorial/Protocol Item
    1. `Start EditDefinition`
-   1. Edit the workflow schema shown bellow. This is not a trivial 
+   1. Create the workflow schema shown bellow. Creating a Composite Activity it not trivial, but it can be imported from github file src/main/resources/boot/CA/Protocol.xml
    1. `Finish EditDefinition`
    1. `Execute AssignNewSchemaVersionFromLast`
 
@@ -49,10 +51,33 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
 
 ### Create All Roles and Agents
 
+1. Open /server/localhost Item
+   - `Excecute CreateNewRole ObjectName:Hematologist SubFolder:tutorial`
+   - `Excecute CreateNewAgent name:HemaLabor password:test Role:Hematologist`
+    
+   - `Excecute CreateNewRole ObjectName:Internist SubFolder:tutorial`
+   - `Excecute CreateNewAgent name:UrinLabor password:test Role:Internist`
+    
+   - `Excecute CreateNewRole ObjectName:Cardiologist SubFolder:tutorial`
+   - `Excecute CreateNewAgent name:Sam password:test Role:Cardiologist`
+    
+   - `Excecute CreateNewRole ObjectName:Optometrist SubFolder:tutorial`
+   - `Excecute CreateNewAgent name:Steve password:test Role:Optometrist`
+
 
 ### Create Description Item called Patient
 
+1. Open /dev/DescriptionFactory Item
+1. `Excecute CreateNewDescription ObjectName:Patient SubFolder:tutorial`
+1. Open /tutorial/Patient Item if it was not opened automatically
+1. `Execute SetPropertyDescription` with 3 Properties:
+   - Name:Name IsMutable:true
+   - Name:Type DefaultValue:Patient
+   - Name:NationalInsuranceNumber IsMutable:true
+1. `Execute SetInstanceWorkflow WorkflowDefinitionName:Protocol WorkflowDefinitionVersion:0`
 
-### Create Patient Item called Joe
+### Instanciate Joe from Patient Description Item
 
-### Instanciate Joe from Patient
+1. 
+
+### Login as HermaLabor and execute the Urinalysis Activity for Joe
