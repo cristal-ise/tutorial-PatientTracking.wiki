@@ -28,7 +28,7 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
        - Blood Biochemical Analysis - Hematologist
        - Urinalysis - Internist
        - ECG - Cardiologist
-       - Comprehensive Eye Examination - Optometrist
+       - Comprehensive Eye Examination - Opthometrist
 
    1. `Execute EditDefinition AgentRole:ROLENAME SchemaType:Synopsis SchemaVersion:0`
    1. `Execute AssignNewSchemaVersionFromLast`
@@ -77,7 +77,5 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
 1. `Execute SetInstanceWorkflow WorkflowDefinitionName:Protocol WorkflowDefinitionVersion:0`
 
 ### Instanciate Joe from Patient Description Item
-
-1. 
 
 ### Login as HermaLabor and execute the Urinalysis Activity for Joe
