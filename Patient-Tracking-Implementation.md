@@ -78,4 +78,10 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
 
 ### Instanciate Joe from Patient Description Item
 
-### Login as HermaLabor and execute the Urinalysis Activity for Joe
+1. Open /tutorial/Patient Item
+   - `Excecute CreateNewInstance ObjectName:Joe SubFolder:tutorial`
+
+### Login as HermaLabor and execute the Urinalysis Activity of Joe
+
+1. Open /tutorial/Joe Item
+   - `Excecute Urinalysis Synopsis:Perfect`
