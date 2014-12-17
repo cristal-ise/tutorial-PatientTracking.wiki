@@ -85,3 +85,5 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
 
 1. Open /tutorial/Joe Item
    - `Excecute Urinalysis Synopsis:Perfect`
+
+Next: [Implementation](Patient-Tracking-Implementation)
