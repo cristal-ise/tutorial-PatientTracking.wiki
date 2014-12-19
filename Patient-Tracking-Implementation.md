@@ -42,7 +42,7 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
 
 1. Open /desc/ActivityDesc/tutorial/Protocol Item
    1. `Start EditDefinition`
-   1. Create the workflow schema shown bellow. Creating a Composite Activity it not trivial, but it can be imported from github file src/main/resources/boot/CA/Protocol.xml
+   1. Create the workflow schema shown bellow. Creating a Composite Activity layout is not trivial, but it can be imported from github file src/main/resources/boot/CA/Protocol.xml
    1. `Finish EditDefinition`
    1. `Execute AssignNewSchemaVersionFromLast`
 
