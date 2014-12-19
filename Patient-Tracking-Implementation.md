@@ -34,7 +34,7 @@ For the sake of simplicity the same Schema is assigned to all Activities and all
    1. `Execute AssignNewSchemaVersionFromLast`
 
 
-### Create Compostie Activity
+### Create Compostie Activity Definition
 
 1. Open /dev/CompositeActivityDefFactory Item
    - `Excecute CreateNewCompositeActivityDef ObjectName:Protocol SubFolder:tutorial`
