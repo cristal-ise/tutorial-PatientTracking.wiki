@@ -1,5 +1,16 @@
 Schema(name: 'Synopsys', folder: 'tutorial', version: -1) {
-    String Synopsys
+    
+}
+
+//This could be defined in a CSV/Excel/Google document as well
+def roleAgentMap = [Hematologist: HemaLabor,
+                    Internist:    UrinLabor,
+                    Cardiologist: Sam,
+                    Optometrist:  Steve]
+
+roleAgentMap.each { role, agent ->
+    Role(name: role, folder: 'tutorial')
+    Agent(name: agent, pwd: 'test', folder: 'tutorial' roles: [role])
 }
 
 //This could be defined in a CSV/Excel/Google document as well
@@ -17,35 +28,13 @@ actNameRoleMap.each { name, role ->
 }
 
 CompositeActivityDefinition(name: 'Protocol', folder: 'tutorial', version: -1) {
-    Layout() {
-        Split() {
-            Loop(true) {
-                Activity('Blood Biochemical Analysis')
-            }
-            Loop(true) {
-                Activity('Urinalysis')
-            }
-            Loop(true) {
-                Activity('ECG')
-            }
-            Loop(true) {
-                Activity('Comprehensive Eye Examination')
-            }
-        }
+    AndSplit { //AndSplit has a list of Blocks and Loop is a Block
+        Loop(condition: 'javascript: true') { ElemAct('Blood Biochemical Analysis') } 
+        Loop(condition: 'javascript: true') { ElemAct('Urinalysis') }
+        Loop(condition: 'javascript: true') { ElemAct('ECG') }
+        Loop(condition: 'javascript: true') { ElemAct('Comprehensive Eye Examination') }
     }
 }
-
-//This could be defined in a CSV/Excel/Google document as well
-def roleAgentMap = [Hematologist: HemaLabor,
-                    Internist:    UrinLabor,
-                    Cardiologist: Sam,
-                    Optometrist:  Steve]
-
-roleAgentMap.each { role, agent ->
-    Role(name: role, folder: 'tutorial')
-    Agent(name: agent, pwd: 'test', folder: 'tutorial')
-}
-
 
 Definition(name: 'Patient', folder: 'tutorial') {
     String name
